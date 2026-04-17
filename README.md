@@ -7,7 +7,7 @@ Estimation of treatment effect in heterogeneous adoption designs.
 
 ## Short description
 
-Estimates the effect of a treatment on an outcome in a heterogeneous adoption design with no untreated, but some quasi-untrearted groups (see de Chaisemartin et. al. (2025)).
+Estimates the effect of a treatment on an outcome in a heterogeneous adoption design with no untreated, but some quasi-untreated groups (see de Chaisemartin et. al. (2025)).
 
 ## Setup
 
