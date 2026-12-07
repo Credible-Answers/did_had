@@ -126,3 +126,6 @@ The command requires that the [**lprobust**](https://github.com/nppackages/nprob
 **<ins>Contact:</ins>**  
 [chaisemartin.packages@gmail.com](mailto:chaisemartin.packages@gmail.com)
 
+
+
+[Credible Answers research team](https://credible-answers.github.io/team.html)
